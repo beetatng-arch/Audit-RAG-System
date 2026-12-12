@@ -12,7 +12,8 @@ Repository Structure
 src/
 ├── retrieval/
 ├── generation/
-└── validation/
+├── validation/
+└── app.py
 
 docs/
 ├── proposal/
@@ -24,6 +25,10 @@ design/
 
 data/
 └── sample-documents/
+
+tests/
+└── test_chunking, test_retrieval, test_validation
+
 
 Branches
  - main
